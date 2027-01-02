@@ -1,0 +1,12 @@
+{
+	"version": 3,
+	"rules": [
+		{
+			"domain_suffix": [
+				"analytics-sg.tiktok.com",
+				"analytics.tiktok.com",
+				"htrace.wetvinfo.com"
+			]
+		}
+	]
+}
